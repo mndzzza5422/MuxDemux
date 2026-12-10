@@ -1,6 +1,7 @@
 import cocotb
 from cocotb.triggers import Timer
 
+
 @cocotb.test()
 async def test_mux_demux(dut):
     dut.ena.value = 1
@@ -27,4 +28,3 @@ async def test_mux_demux(dut):
                         f"Fallo d={d:04b} sel_in={sel_in} sel_out={sel_out} btn0={btn0}: "
                         f"esperado {esperado_uo:05b}, obtenido {salida:05b}"
                     )
-g
